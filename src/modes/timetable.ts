@@ -851,7 +851,7 @@ function mountMiniBingo(
       <aside class="bingo-caller-panel">
         <div class="bingo-roulette-box">
           <div class="bingo-draw-img-wrap">
-            <img id="tt-bng-img" src="assets/sprites/mascot.webp" alt="ルーレット" />
+            <img id="tt-bng-img" src="assets/sprites/riku.webp" alt="ルーレット" />
           </div>
           <div class="bingo-draw-name" id="tt-bng-name">ルーレットを回そう！</div>
         </div>

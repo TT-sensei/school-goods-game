@@ -65,7 +65,7 @@ export function mountBingoMode(ctx: ModeContext): ModeController {
           <aside class="bingo-caller-panel">
             <div class="bingo-roulette-box">
               <div class="bingo-draw-img-wrap">
-                <img id="bng-draw-img" src="assets/sprites/mascot.webp" alt="ルーレット" />
+                <img id="bng-draw-img" src="assets/sprites/riku.webp" alt="ルーレット" />
               </div>
               <div class="bingo-draw-name" id="bng-draw-name">ルーレットを回そう！</div>
             </div>
@@ -135,7 +135,7 @@ export function mountBingoMode(ctx: ModeContext): ModeController {
 
     // Pick card items + extra decoy items for the roulette draw pool
     const poolSize = Math.min(SCHOOL_ITEMS.length, neededForCard + 7);
-    const { items: poolItems } = pickItemsForRound(ctx.category, poolSize);
+    const { items: poolItems, mixedInExtras } = pickItemsForRound(ctx.category, poolSize);
     const cardItems = shuffle(poolItems.slice(0, neededForCard));
     drawPool = shuffle([...poolItems]);
 
@@ -154,9 +154,9 @@ export function mountBingoMode(ctx: ModeContext): ModeController {
       }
     }
 
-    if (drawImgEl) drawImgEl.src = 'assets/sprites/mascot.webp';
+    if (drawImgEl) drawImgEl.src = 'assets/sprites/riku.webp';
     if (drawNameEl) drawNameEl.textContent = 'ルーレットを回そう！';
-    if (msgEl) msgEl.textContent = '出たグッズがカードにあったらタップしてね！';
+    if (msgEl) msgEl.textContent = mixedInExtras ? 'このカテゴリだけでは足りないので、ほかのカテゴリのグッズも混ざっているよ。出たグッズがカードにあったらタップしてね！' : '出たグッズがカードにあったらタップしてね！';
     if (histEl) histEl.innerHTML = '';
     if (spinBtn) spinBtn.disabled = false;
 

@@ -55,8 +55,8 @@ class CollectionStore {
   private unsubAutoSave: (() => void) | null = null;
   private onUnlockCb: ((itemId: string, isNew: boolean) => void) | null = null;
   private recentlyUnlocked = new Set<string>();
-  // Temporary gallery unlock-all mode active by default so all illustrations can be viewed immediately
-  private unlockAll = true;
+  // Collection starts locked; items unlock through play. The collection screen can toggle unlock-all for viewing.
+  private unlockAll = false;
 
   async init(): Promise<void> {
     try {

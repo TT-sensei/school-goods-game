@@ -183,13 +183,13 @@ class SchoolGameApp {
       </div>
       <main class="title-screen">
         <section class="title-hero">
-          <img class="title-mascot" src="assets/sprites/mascot.webp" alt="案内役の小学生" draggable="false" />
+          <img class="title-mascot" src="assets/sprites/riku.webp" alt="案内役のりく" draggable="false" />
           <div class="title-heading-wrap">
             <span class="title-kicker">🏫 小学生の学校グッズ大集合！</span>
             <h1 class="title-main">学校グッズ神経衰弱＆ビンゴ</h1>
             <p class="title-sub">国語・書写や算数などの教科から、学校生活・自然・社会・世界のグッズまで全${total}種類！遊んで教室に飾ろう！</p>
             <div class="tt-pills"><span class="tt-pill">小学1〜6年生 生活・学校生活</span><span class="tt-pill">TT-sensei</span></div>
-            <div class="tt-guide"><img src="https://tt-sensei.github.io/navi-character-/assets/web/characters/riku/expressions/01-normal-smile.webp" alt="りく" onerror="this.style.display='none'"><span>りくだよ。学校のどうぐ、どれだけ知ってる？神経衰弱とビンゴで集めて、教室に飾ろう。</span></div>
+            <div class="tt-guide"><span>りくだよ。学校のどうぐ、どれだけ知ってる？神経衰弱とビンゴで集めて、教室に飾ろう。</span></div>
           </div>
         </section>
 
